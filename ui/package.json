@@ -138,7 +138,7 @@
     "text-encoder-lite": "2.0.0",
     "walk-sync": "^2.0.2",
     "xstate": "^3.3.3",
-    "yargs-parser": "^13.1.1"
+    "yargs-parser": "^22.0.0"
   },
   "optionalDependencies": {
     "@babel/core": "^7.5.5",
